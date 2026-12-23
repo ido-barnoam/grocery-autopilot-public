@@ -1,0 +1,5 @@
+{
+  "regions": ["fra1"],
+  "functions": { "api/**/*.ts": { "maxDuration": 30 } },
+  "crons": [{ "path": "/api/awake", "schedule": "0 6 * * *" }]
+}

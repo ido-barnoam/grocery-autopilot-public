@@ -1,0 +1,13 @@
+spikes/
+laptop/
+scripts/
+test/
+vendor/
+db/
+sessions/
+lists/
+secrets.env
+vercel.env
+*.env
+.env*
+node_modules/

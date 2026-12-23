@@ -1,0 +1,25 @@
+{
+  "name": "grocery-autopilot",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "make-secrets": "tsx scripts/make-secrets.ts",
+    "login": "tsx laptop/login.ts",
+    "fill": "tsx laptop/fill.ts",
+    "job": "sh laptop/install.sh",
+    "duet": "tsx scripts/duet.ts"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0",
+    "postgres": "4.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.10"
+  }
+}
